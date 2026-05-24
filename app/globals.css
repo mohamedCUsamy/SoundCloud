@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --logo-color: #ffffff;
+    --header-bg: #111111;
+    --player-bg: #121212;
+  }
+
+  /* Logo color variants */
+  [data-logo="white"] { --logo-color: #ffffff; }
+  [data-logo="orange"] { --logo-color: #ff5500; }
+
+  /* Header background variants (both solid — never translucent) */
+  [data-header="dark"] { --header-bg: #111111; }
+  [data-header="dark-secondary"] { --header-bg: #333333; }
+
+  /* Player background variants */
+  [data-player="default"] { --player-bg: #121212; }
+  [data-player="lighter"] { --player-bg: #1c1b1b; }
+
+  html {
+    background-color: #111111;
+    color: #e5e2e1;
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  body { min-height: 100vh; }
+
+  .material-symbols-outlined {
+    font-family: "Material Symbols Outlined";
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  .hide-scrollbar::-webkit-scrollbar { display: none; }
+}
